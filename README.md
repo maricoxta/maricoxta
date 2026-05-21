@@ -1,10 +1,14 @@
 # 👩🏻‍💻 Marianna Costa
 
-**`Engenheira e Analista de Dados`**
+**`Analytics Engineer | Databricks | Azure DevOps | Python | SQL | Power BI`**
 
-Sou engenheira com atuação em **Data Analytics**, especializada na transformação de dados em insights estratégicos para o negócio. Tenho experiência com **ETL/ELT**, **Python**, **SQL**, **Power BI**, web scraping, APIs, análise de KPIs e automação de processos. Me interesso por governança de dados, cultura data-driven e soluções que geram valor real às organizações.
+Engenheira com atuação em Analytics Engineering e Data Analytics, focada na construção de soluções de dados voltadas para eficiência operacional, confiabilidade das informações e suporte à tomada de decisão.
 
-Atualmente, compartilho minha trilha de conhecimento aprendendo soluções e projetos que envolvem desde coleta de dados públicos até análises preditivas com **Machine Learning** e **PLN**. Meu objetivo é tornar dados complexos mais acessíveis, compreensíveis e aplicáveis.
+Tenho experiência com desenvolvimento e otimização de pipelines ETL/ELT, transformação e modelagem de dados, automação de processos, integração de APIs, web scraping e construção de dashboards e análises estratégicas. Atuo com foco em escalabilidade, performance, governança e qualidade dos dados.
+
+Atualmente trabalho com tecnologias e ferramentas como Python, SQL, Databricks, Azure DevOps e Power BI, contribuindo para a estruturação de ambientes analíticos mais organizados, acessíveis e orientados a dados.
+
+Me interesso por arquitetura de dados, analytics engineering, data governance, business intelligence e desenvolvimento de soluções que transformem dados complexos em informações claras, úteis e aplicáveis ao negócio.
 .
 
 <p align="left">
