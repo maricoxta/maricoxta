@@ -8,7 +8,7 @@ No trabalho: **Databricks (PySpark), Azure DevOps, Python, SQL e Power BI**.
 Nos projetos pessoais, testo stacks de **custo zero**: dlt, dbt, Postgres/Supabase, GitHub Actions e Vercel.
 
 <p align="left">
-  <a href="https://maricoxta.github.io"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-maricoxta.github.io-E0763A?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+  <a href="https://maricoxta.github.io"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-maricoxta.github.io-D4A72C?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/maricoxta"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
