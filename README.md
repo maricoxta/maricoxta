@@ -1,67 +1,48 @@
-# 👩🏻‍💻 Marianna Costa
+# Oi, eu sou a Mari Costa 👋
 
-**`Analytics Engineer | Databricks | Azure DevOps | Python | SQL | Power BI`**
+**Engenheira de Dados · Analytics Engineer**
 
-Engenheira com atuação em Analytics Engineering e Data Analytics, focada na construção de soluções de dados voltadas para eficiência operacional, confiabilidade das informações e suporte à tomada de decisão.
+Vim da análise de dados para a engenharia. Por isso construo pipelines pensando em quem vai **consumir** o dado: modelagem com grão bem definido, métrica que fecha com a fonte e teste de qualidade antes do dashboard.
 
-Tenho experiência com desenvolvimento e otimização de pipelines ETL/ELT, transformação e modelagem de dados, automação de processos, integração de APIs, web scraping e construção de dashboards e análises estratégicas. Atuo com foco em escalabilidade, performance, governança e qualidade dos dados.
-
-Atualmente trabalho com tecnologias e ferramentas como Python, SQL, Databricks, Azure DevOps e Power BI, contribuindo para a estruturação de ambientes analíticos mais organizados, acessíveis e orientados a dados.
-
-Me interesso por arquitetura de dados, analytics engineering, data governance, business intelligence e desenvolvimento de soluções que transformem dados complexos em informações claras, úteis e aplicáveis ao negócio.
-.
+No trabalho: **Databricks, Azure DevOps, Python, SQL e Power BI**.
+Nos projetos pessoais, testo stacks de **custo zero**: dlt, dbt, Postgres/Supabase, GitHub Actions e Vercel.
 
 <p align="left">
-    <a href="https://www.linkedin.com/in/maricoxta">
-        <img 
-            alt="LinkedIn" 
-            title="Conecte-se comigo no LinkedIn" 
-            src="https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"
-        />
-    </a>
-    <a href="https://github.com/maricoxta?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/maricoxta?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+  <a href="https://www.linkedin.com/in/maricoxta"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 ---
 
-### 🧠 Principais Tecnologias & Ferramentas
+## 🛠️ Projetos em destaque
 
-<img align="left" alt="Python" title="Python" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-<img align="left" alt="Pandas" title="Pandas" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/>
-<img align="left" alt="SQL" title="SQL" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
-<img align="left" alt="Power BI" title="Power BI" width="30px" src="https://img.icons8.com/color/48/power-bi.png"/>
-<img align="left" alt="Git" title="Git" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-<img align="left" alt="VSCode" title="Visual Studio Code" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"/>
-<img align="left" alt="Jupyter" title="Jupyter Notebook" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg"/>
-<img align="left" alt="Azure" title="Microsoft Azure" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg"/>
-<img align="left" alt="Google Cloud" title="Google Cloud Platform" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg"/>
-<img align="left" alt="AWS" title="Amazon Web Services" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg"/>
+### 📈 [traffic-brain](https://github.com/maricoxta/traffic-brain): pipeline de Meta Ads com dlt + dbt
+Ingestão incremental da Meta Marketing API com **reprocessamento de janela de 28 dias** (a Meta revisa conversões passadas), modelagem em camadas no dbt (staging → intermediate → marts), **snapshots SCD2**, testes de reconciliação e leads com **PII em SHA-256 (LGPD)**. CI roda a pipeline inteira num Postgres descartável a cada push.
+`Python` `dlt` `dbt-core` `Postgres/Supabase` `GitHub Actions` `n8n`
 
-<br/><br/>
+### 🏛️ [legislativo-dashboard](https://github.com/maricoxta/legislativo-dashboard): dados abertos da Câmara e do Senado
+Dois jobs diários no GitHub Actions: um carrega a situação dos PLs a partir dos arquivos anuais da Câmara (upsert idempotente, falha se o layout do CSV mudar), e outro **classifica os PLs por tema** com TF-IDF + Regressão Logística, com divisão temporal treino/validação/teste e avaliação gravada a cada execução. Painel em Next.js com cache de API no Postgres.
+`Python` `scikit-learn` `Supabase` `GitHub Actions` `Next.js` · [🔗 no ar](https://legislativo-dashboard.vercel.app/)
+
+### 🐺 [painel-de-gastos](https://painel-de-gastos-alcateia.vercel.app): finanças pessoais para uma mentoria
+Ingestão de extratos em **OFX, CSV, XLSX e PDF** com detecção de formato pelo conteúdo, deduplicação, projeção de parcelas e categorização por regras aprendidas. Isolamento por usuária com **Row Level Security**, concorrência otimista e trilha de auditoria.
+`Python` `Flask` `Supabase (RLS)` `Vercel`
+
+### 📅 [meu-planner](https://github.com/maricoxta/meu-planner): planner integrado ao Google Agenda
+OAuth com o refresh token guardado só no servidor (Edge Function), RLS por usuária e compartilhamento só leitura.
+`Supabase` `Edge Functions` `Google Calendar API` · [🔗 no ar](https://meu-planner-gray.vercel.app)
 
 ---
 
-### 📊 Estatísticas do GitHub
+## 🧰 Stack
 
-<p>
-  <img 
-    align="left" 
-    alt="Marianna's GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=maricoxta&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
+| Área | Ferramentas |
+|---|---|
+| Linguagens | Python, SQL |
+| Ingestão e transformação | dlt, dbt-core, pandas |
+| Plataformas | Databricks, Azure (DevOps), Supabase/Postgres |
+| Orquestração e CI | GitHub Actions, Azure DevOps, n8n |
+| Visualização | Power BI, Next.js + Recharts |
 
-  <img 
-    align="left" 
-    alt="Linguagens Mais Usadas" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=maricoxta&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8" 
-  />
-</p>
+## 📌 No que estou trabalhando
+
+- **traffic-brain, fase 2:** cruzar leads com o CRM para medir custo por **venda**, não só por lead.
