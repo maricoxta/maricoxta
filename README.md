@@ -4,7 +4,7 @@
 
 Vim da análise de dados para a engenharia. Por isso construo pipelines pensando em quem vai **consumir** o dado: modelagem com grão bem definido, métrica que fecha com a fonte e teste de qualidade antes do dashboard.
 
-No trabalho: **Databricks, Azure DevOps, Python, SQL e Power BI**.
+No trabalho: **Databricks (PySpark), Azure DevOps, Python, SQL e Power BI**.
 Nos projetos pessoais, testo stacks de **custo zero**: dlt, dbt, Postgres/Supabase, GitHub Actions e Vercel.
 
 <p align="left">
@@ -38,7 +38,7 @@ OAuth com o refresh token guardado só no servidor (Edge Function), RLS por usu�
 | Área | Ferramentas |
 |---|---|
 | Linguagens | Python, SQL |
-| Ingestão e transformação | dlt, dbt-core, pandas |
+| Ingestão e transformação | PySpark, dlt, dbt-core, pandas |
 | Plataformas | Databricks, Azure (DevOps), Supabase/Postgres |
 | Orquestração e CI | GitHub Actions, Azure DevOps, n8n |
 | Visualização | Power BI, Next.js + Recharts |
