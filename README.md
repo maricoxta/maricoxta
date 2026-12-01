@@ -8,12 +8,15 @@ No trabalho: **Databricks (PySpark), Azure DevOps, Python, SQL e Power BI**.
 Nos projetos pessoais, testo stacks de **custo zero**: dlt, dbt, Postgres/Supabase, GitHub Actions e Vercel.
 
 <p align="left">
+  <a href="https://maricoxta.github.io"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-maricoxta.github.io-0F766E?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/maricoxta"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 </p>
 
 ---
 
 ## 🛠️ Projetos em destaque
+
+> Os cases completos, com arquitetura e decisões de engenharia, estão no **[portfólio](https://maricoxta.github.io)**.
 
 ### 📈 [traffic-brain](https://github.com/maricoxta/traffic-brain): pipeline de Meta Ads com dlt + dbt
 Ingestão incremental da Meta Marketing API com **reprocessamento de janela de 28 dias** (a Meta revisa conversões passadas), modelagem em camadas no dbt (staging → intermediate → marts), **snapshots SCD2**, testes de reconciliação e leads com **PII em SHA-256 (LGPD)**. CI roda a pipeline inteira num Postgres descartável a cada push.
@@ -45,4 +48,4 @@ OAuth com o refresh token guardado só no servidor (Edge Function), RLS por usu�
 
 ## 📌 No que estou trabalhando
 
-- **traffic-brain, fase 2:** cruzar leads com o CRM para medir custo por **venda**, não só por lead.
+- **traffic-brain:** conector real da plataforma de pagamento, para medir custo por **venda** com dados reais (a atribuição já está pronta no dbt).
